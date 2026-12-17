@@ -1,0 +1,6 @@
+{
+  "name": "CleanCity - Swachh Nagar",
+  "description": "Modern civic reporting and municipal resolution portal for Karnataka cities with geo-tagged complaints, interactive maps, Before/After proof sliders, Admin analytics, and Gemini-powered civic workflows.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
